@@ -41,7 +41,7 @@ I learn by shipping, not by collecting tutorials. I care about simple, solid sol
 <img src="./assets/sisyphus.svg" width="100%" alt="Sisyphus pushing the boulder uphill"/>
 
 <p align="center">
-  <i>"One must imagine Sisyphus happy."</i>
+  <i>"The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy."</i>
   <br/>
   <sub>Albert Camus, The Myth of Sisyphus</sub>
 </p>
