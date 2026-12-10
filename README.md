@@ -32,16 +32,9 @@ I learn by shipping, not by collecting tutorials. I care about simple, solid sol
 
 ### GitHub stats
 
-<div align="center">
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shashwat-06&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=f472b6&icon_color=f9a8d4&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shashwat-06&layout=compact&langs_count=6&bg_color=0d1117&title_color=f472b6&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Shashwat-06&background=0d1117&border=30363d&border_radius=12&ring=f472b6&fire=f472b6&currStreakLabel=f472b6&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" alt="Streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shashwat-06&bg_color=0d1117&color=8b949e&title_color=f472b6&line=f472b6&point=fbcfe8&area=true&area_color=f472b6&radius=12&hide_border=true&custom_title=Contributions" alt="Contribution graph"/>
-
-</div>
+<img src="./assets/activity.svg" width="100%" alt="Contribution graph"/>
 
 <br/>
 
