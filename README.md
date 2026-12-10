@@ -38,4 +38,10 @@ I learn by shipping, not by collecting tutorials. I care about simple, solid sol
 
 <br/>
 
-<p align="center"><sub>Keep things simple. Build things that work.</sub></p>
+<img src="./assets/sisyphus.svg" width="100%" alt="Sisyphus pushing the boulder uphill"/>
+
+<p align="center">
+  <i>"One must imagine Sisyphus happy."</i>
+  <br/>
+  <sub>Albert Camus, The Myth of Sisyphus</sub>
+</p>
